@@ -116,4 +116,4 @@ The Tableau Prep flow in `tableau/prep/` documents the two-source cleaning work.
 
 ## Attribution
 
-Data: World Bank World Development Indicators and FAO/World Bank CoAHD. Figures and visualizations: project team, using SAS Viya and Tableau. For formal source citations and the team's AI-tool disclosure, see the final research paper once added.
+Data: World Bank World Development Indicators and FAO/World Bank CoAHD. Figures and visualizations: project team, using SAS Viya and Tableau. For formal source citations, see the final research paper once added.
