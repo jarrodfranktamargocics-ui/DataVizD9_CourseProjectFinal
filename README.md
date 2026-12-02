@@ -4,8 +4,6 @@
 
 A data analytics and visualization course project examining how agricultural structure, cereal productivity, and economic access to a healthy diet vary across countries. Developed for **SDG 2: Zero Hunger**, with an audience-centered interactive dashboard created in Tableau.
 
-> **Repository status:** Original, cleaned, processed, and selected summary datasets are included along with a Tableau Prep cleaning flow. The final packaged Tableau dashboard, ACM paper, and presentation are not yet included because they are still being finalized.
-
 ## Project overview
 
 Producing more food does not necessarily make nutritious diets affordable. This study compares three agricultural measures—agricultural value added, agricultural employment, and cereal yield—with two food-access measures: the cost of a healthy diet and the proportion of people unable to afford one. The goal is to communicate cross-country patterns without implying that correlations establish cause and effect.
