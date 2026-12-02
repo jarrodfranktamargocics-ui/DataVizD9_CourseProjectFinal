@@ -31,8 +31,6 @@ Primary sources: [World Bank WDI](https://data.worldbank.org/) · [FAO Food Pric
 
 ## Dashboard walkthrough
 
-The project uses a continuous, scrollable dashboard with three clearly labeled sections:
-
 | Section | Intended audience | What it communicates |
 | --- | --- | --- |
 | **Global overview** | All viewers | KPI summaries, geographic distribution of diet unaffordability, and highest/lowest country comparisons |
@@ -41,7 +39,7 @@ The project uses a continuous, scrollable dashboard with three clearly labeled s
 
 Interactive controls are scoped to relevant charts: the farmer section uses a **Year** selection and the household section a **Country** selection. The precomputed correlation matrix summarizes pooled data and is **not** recalculated by the country filter. Viewers should read each chart's title and data coverage before comparing results.
 
-**Published dashboard:** _Link to be added after publication and final interaction testing._
+**Published dashboard:** (https://public.tableau.com/app/profile/jesus.carlos.lazaro/viz/Group9DataVisualization-LiveDashboard/DASHBOARD)
 
 ## Selected findings
 
