@@ -78,9 +78,9 @@ SDG2_Agriculture_Healthy_Diet/
 │   ├── prep/
 │   │   ├── FINAL-DATAVIZ.tfl
 │   │   └── README.md
-│   └── dashboard/                 # Final .twbx to be added
-├── paper/                         # Final ACM paper to be added
-└── presentation/                  # Final slides to be added
+│   └── dashboard/                
+├── paper/                         
+└── presentation/                 
 ```
 
 ### Data lineage
