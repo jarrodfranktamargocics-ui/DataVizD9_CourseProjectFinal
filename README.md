@@ -39,7 +39,7 @@ Primary sources: [World Bank WDI](https://data.worldbank.org/) · [FAO Food Pric
 
 Interactive controls are scoped to relevant charts: the farmer section uses a **Year** selection and the household section a **Country** selection. The precomputed correlation matrix summarizes pooled data and is **not** recalculated by the country filter. Viewers should read each chart's title and data coverage before comparing results.
 
-**Published dashboard:** (https://public.tableau.com/app/profile/jesus.carlos.lazaro/viz/Group9DataVisualization-LiveDashboard/DASHBOARD)
+**Published dashboard:** (https://public.tableau.com/app/profile/jesus.carlos.lazaro/viz/Group9DataVisualization-LiveDashboard/GlobalOverview)
 
 ## Selected findings
 
